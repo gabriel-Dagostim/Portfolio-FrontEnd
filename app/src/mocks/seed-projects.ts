@@ -202,6 +202,8 @@ const SWIPE = (f: string) => `/estrela-projects/swipe/${f}`
 const LEG = (f: string) => `/legacy-projects/${f}`
 const DEBUTANTE = (f: string) => `/legacy-projects/debutante/${f}`
 const CCH = (f: string) => `/legacy-projects/cartas-contra-a-humanidade/${f}`
+const POKEMON = (f: string) => `/legacy-projects/pokemon/${f}`
+const NEXUS_TRIVIA = (f: string) => `/legacy-projects/nexus-trivia/${f}`
 
 export const SEED_PROJECTS: Project[] = [
   {
@@ -920,6 +922,112 @@ export const SEED_PROJECTS: Project[] = [
     featured: false,
     published: true,
     order: 13,
+    status: "published",
+  },
+  {
+    id: "proj-arena-dex",
+    slug: "how-is-the-pokemon",
+    title: {
+      en: "Arena Dex: Who's That Pokémon?",
+      pt: "Arena Dex: Quem é esse Pokémon?",
+      es: "Arena Dex: ¿Quién es ese Pokémon?",
+    },
+    shortDescription: {
+      en: "Silhouette guessing arena for 1 to 8 trainers with 2s prep timer, proximity scoring, speed duel bonuses, and Web Audio sound effects.",
+      pt: "Arena de silhuetas Pokémon para 1 a 8 treinadores com preparo de 2s, pontuação por proximidade, bônus de velocidade e efeitos sonoros.",
+      es: "Arena de siluetas Pokémon para 1 a 8 entrenadores con preparación de 2s, puntuación por cercanía, bono de velocidad y audio.",
+    },
+    fullDescription: {
+      en: "A responsive daylight Pokédex arena built with Vanilla JS, Node.js serverless functions, Sharp silhouette processing, and Upstash Redis rooms. Players compete across generations 1–9 in 10 timed rounds with typing-proximity scoring and speed bonuses for first correct answers.",
+      pt: "Arena responsiva em tema claro inspirada na Pokédex, com backend serverless em Node.js, geração de silhuetas com Sharp e salas temporárias no Upstash Redis. Suporta da 1ª à 9ª geração em 10 rodadas com pontuação por proximidade na escrita, dicas e bônus de velocidade.",
+      es: "Arena responsiva en tema claro inspirada en Pokédex, con backend serverless en Node.js, siluetas generadas con Sharp y salas temporales en Upstash Redis. Incluye generaciones 1 a 9, puntuación por similitud ortográfica, pistas y bonificación por rapidez.",
+    },
+    context: {
+      en: "Personal web game project deployed on Vercel with Upstash Redis room state and PokéAPI sprite integration.",
+      pt: "Projeto pessoal publicado na Vercel com estado de salas no Upstash Redis e integração direta com sprites da PokéAPI.",
+      es: "Proyecto personal publicado en Vercel con salas en Upstash Redis e integración de sprites desde PokéAPI.",
+    },
+    participation: {
+      en: "Designed the full Pokédex daylight UI, hexagonal Pokéball crest, Web Audio SFX, serverless room API, proximity scorer, and automated tests.",
+      pt: "Projetei a interface Pokédex em tema claro, emblema hexagonal, efeitos sonoros em Web Audio, API serverless de salas, cálculo por proximidade e testes.",
+      es: "Diseñé la interfaz Pokédex, emblema hexagonal, efectos en Web Audio, API serverless de salas, puntuación por cercanía y pruebas.",
+    },
+    technicalChallenges: {
+      en: "Synchronizing serverless turns without leaking Pokémon answers before reveal, computing tolerant Levenshtein proximity points, and guaranteeing zero layout overflow on mobile.",
+      pt: "Sincronizar turnos em funções serverless sem vazar a resposta antes da revelação, pontuar respostas aproximadas e garantir responsividade completa.",
+      es: "Sincronizar turnos serverless sin filtrar la respuesta antes de revelar, puntuar similitudes y mantener responsividad total en móvil.",
+    },
+    categoryId: "cat-personal",
+    areaId: "area-fs",
+    creationDate: "2026-04-01",
+    technologyIds: ["html5", "css3", "js", "node", "rest"],
+    githubUrl: "https://github.com/gabriel-Dagostim/how-is-the-pokemon",
+    liveUrl: "https://pokemon.gabrieldagostim.com",
+    coverImageUrl: POKEMON("arena-desktop.png"),
+    thumbnailUrl: POKEMON("home-desktop.png"),
+    galleryImages: [
+      POKEMON("home-desktop.png"),
+      POKEMON("arena-desktop.png"),
+      POKEMON("lobby-desktop.png"),
+      POKEMON("home-mobile.png"),
+    ],
+    featured: true,
+    published: true,
+    order: 14,
+    status: "published",
+  },
+  {
+    id: "proj-nexus-trivia",
+    slug: "nexus-trivia",
+    title: {
+      en: "NexusTrivia 3D: Quiz Arena & Perfil",
+      pt: "NexusTrivia 3D: Perguntados & Perfil",
+      es: "NexusTrivia 3D: Preguntados & Perfil",
+    },
+    shortDescription: {
+      en: "Claymorphism 3D trivia and party card game with Three.js wheel, 1,530 PT-BR questions, browser-hosted WebRTC P2P rooms (up to 5 phones), and 10-theme Perfil decks.",
+      pt: "Arena 3D em estética Massinha com roleta em Three.js, 1.530 perguntas em PT-BR, salas P2P no navegador (até 5 celulares) e modo Perfil com 10 baralhos.",
+      es: "Juego 3D de trivia y cartas Perfil con ruleta en Three.js, 1.530 preguntas en PT-BR, salas P2P en navegador (hasta 5 móviles) y 10 mazos.",
+    },
+    fullDescription: {
+      en: "Two games in one responsive Next.js platform designed to run smoothly on Vercel's free tier: Perguntados Arena 3D with a custom Three.js wheel, difficulty levels, bots, and PeerJS P2P rooms where the host runs game state in the browser; plus a physical-table Perfil mode with 84 ten-clue cards across 10 themes and real-time Wikidata/OpenTDB expansion.",
+      pt: "Plataforma com dois modos completos pensada para rodar leve no plano gratuito da Vercel: Perguntados Arena 3D com roleta em Three.js, níveis de dificuldade, bots e multiplayer P2P em WebRTC para até 5 celulares; e modo Perfil Clássico com 84 cartas de 10 pistas em 10 temas, placar de mesa e expansão via Wikidata/OpenTDB no Neon Postgres.",
+      es: "Plataforma con dos modos pensada para correr ligera en el plan gratuito de Vercel: Perguntados Arena 3D con ruleta Three.js, bots y salas WebRTC P2P para hasta 5 móviles; más modo Perfil con 84 cartas de 10 pistas en 10 temas y expansión por Wikidata.",
+    },
+    context: {
+      en: "Personal full-stack multiplayer quiz and party game platform engineered with browser-side P2P networking and Neon Serverless Postgres.",
+      pt: "Projeto pessoal full-stack de quiz e jogos em grupo com arquitetura P2P no navegador e persistência em Neon Serverless Postgres.",
+      es: "Proyecto personal full-stack de trivia y fiesta con red P2P en navegador y persistencia en Neon Serverless Postgres.",
+    },
+    participation: {
+      en: "Built the Three.js clay mascot and 3D roulette wheel, curated 1,530 trivia questions and 84 Perfil cards, designed the vector icon system, Web Audio synthesizer, P2P host protocol, and Prisma auth/ranking APIs.",
+      pt: "Construí o mascote e a roleta em Three.js, a base com 1.530 perguntas e 84 cartas de Perfil, sistema completo de ícones vetoriais, áudio sintetizado, protocolo P2P e APIs com Prisma.",
+      es: "Desarrollé la mascota y ruleta Three.js, el banco de 1.530 preguntas y 84 cartas, sistema vectorial de iconos, audio sintetizado, protocolo P2P y APIs con Prisma.",
+    },
+    technicalChallenges: {
+      en: "Running authoritative multiplayer rooms for 5 mobile browsers over PeerJS/WebRTC without serverless compute bottlenecks while syncing dynamic theme backdrops and crisp Three.js WebGL framing.",
+      pt: "Coordenar partidas multiplayer autoritativas para até 5 celulares via WebRTC sem sobrecarregar funções serverless, além de sincronizar cenários temáticos dinâmicos com renderização 3D em Three.js.",
+      es: "Coordinar partidas multijugador para hasta 5 móviles por WebRTC sin saturar funciones serverless y sincronizar escenarios temáticos con Three.js.",
+    },
+    categoryId: "cat-personal",
+    areaId: "area-fs",
+    creationDate: "2026-04-02",
+    technologyIds: ["next", "react", "ts", "tailwind", "three", "pg", "prisma", "rest"],
+    githubUrl: "https://github.com/gabriel-Dagostim/nexus-trivia",
+    coverImageUrl: NEXUS_TRIVIA("home-desktop.png"),
+    thumbnailUrl: NEXUS_TRIVIA("perguntados-wheel.png"),
+    galleryImages: [
+      NEXUS_TRIVIA("home-desktop.png"),
+      NEXUS_TRIVIA("perguntados-wheel.png"),
+      NEXUS_TRIVIA("perguntados-desktop.png"),
+      NEXUS_TRIVIA("perfil-room.png"),
+      NEXUS_TRIVIA("perfil-card.png"),
+      NEXUS_TRIVIA("temas-desktop.png"),
+      NEXUS_TRIVIA("home-mobile.png"),
+    ],
+    featured: true,
+    published: true,
+    order: 15,
     status: "published",
   },
 ]
