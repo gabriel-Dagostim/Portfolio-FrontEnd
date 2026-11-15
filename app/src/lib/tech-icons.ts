@@ -50,6 +50,8 @@ export function getTechIconUrl(techId: string): string | null {
     figma: `${D}/figma/figma-original.svg`,
     three: S("threedotjs"),
     r3f: S("threedotjs"),
+    babylon: `${D}/babylonjs/babylonjs-original.svg`,
+    nestjs: `${D}/nestjs/nestjs-original.svg`,
     wordpress: S("wordpress"),
     elementor: S("elementor"),
     jquery: S("jquery"),
